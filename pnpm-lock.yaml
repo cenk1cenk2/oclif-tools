@@ -52,7 +52,7 @@ importers:
         specifier: ^26.6.11
         version: 26.6.11
       commitizen:
-        specifier: ^5.0.1
+        specifier: ^5.0.2
         version: 5.1.0(@types/node@26.6.11)(typescript@6.0.3)
       eslint:
         specifier: ^10.16.0
