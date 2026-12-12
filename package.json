@@ -60,7 +60,7 @@
     "@oclif/core": "^5.1.15",
     "@tsconfig/node26": "^26.0.2",
     "@types/node": "^26.6.11",
-    "commitizen": "^5.0.2",
+    "commitizen": "^5.1.0",
     "eslint": "^10.16.0",
     "jiti": "^2.7.0",
     "listr2": "^11.4.1",
