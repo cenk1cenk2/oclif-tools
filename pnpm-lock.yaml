@@ -28,8 +28,8 @@ importers:
         specifier: ^3.0.19
         version: 3.0.19(@types/node@26.6.12)(typescript@6.0.3)
       '@cenk1cenk2/eslint-config':
-        specifier: ^3.4.17
-        version: 3.4.17(@typescript-eslint/utils@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: ^3.4.18
+        version: 3.4.18(@typescript-eslint/utils@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@listr2/manager':
         specifier: ^5.0.2
         version: 5.0.2(listr2@12.1.0)
@@ -114,8 +114,8 @@ packages:
     resolution: {integrity: sha512-CQCMVdPIw1CuwOpDlGEtGiv4lm0wWZHF8TJ7NqHMkvS6hOx+dlnGwoA2pLtCMOnNYB3yIBYUoKrrnf7D5LD+Eg==}
     engines: {node: '>= 24'}
 
-  '@cenk1cenk2/eslint-config@3.4.17':
-    resolution: {integrity: sha512-2TiaAp+rONo2l46fjqTgGyf4ZJAzJYEnDSxkO2e50Fdx9yJYKyRBmTcLCZ5XlhOIrHckW39VimJn+2QGO7mN7A==}
+  '@cenk1cenk2/eslint-config@3.4.18':
+    resolution: {integrity: sha512-PxTj7uMYVVrFVezhAIIUk7Es1lz8l6rpvWNzFd8k1fONqpuEyQZb70zWC78Ao4aCuMVbdvO2KwHPjt+EbQNxMA==}
     peerDependencies:
       '@vue/eslint-config-typescript': '>= 14.1.1'
       eslint: '>= 9'
@@ -2336,7 +2336,7 @@ snapshots:
       - babel-plugin-macros
       - typescript
 
-  '@cenk1cenk2/eslint-config@3.4.17(@typescript-eslint/utils@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@cenk1cenk2/eslint-config@3.4.18(@typescript-eslint/utils@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@stylistic/eslint-plugin': 6.1.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
