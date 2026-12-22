@@ -57,7 +57,7 @@
     "@nestjs/common": "^12.7.0",
     "@nestjs/core": "^12.7.0",
     "@nestjs/testing": "^12.7.0",
-    "@oclif/core": "^5.1.17",
+    "@oclif/core": "^5.1.18",
     "@tsconfig/node26": "^26.0.2",
     "@types/node": "^26.6.12",
     "commitizen": "^6.1.0",
