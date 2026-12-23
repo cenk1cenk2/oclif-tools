@@ -24,7 +24,7 @@ include:
       - /node/test.gitlab-ci.yml
 
   - project: devops/pipelines
-    ref: semantic-release@3.0.0
+    ref: semantic-release@3.0.1
     file:
       - /semantic-release/publish.gitlab-ci.yml
 
