@@ -51,7 +51,7 @@
     "reflect-metadata": "^0.2.1"
   },
   "devDependencies": {
-    "@cenk1cenk2/cz-cc": "^3.0.23",
+    "@cenk1cenk2/cz-cc": "^3.0.25",
     "@cenk1cenk2/eslint-config": "^3.4.22",
     "@listr2/manager": "^5.0.2",
     "@nestjs/common": "^12.7.1",
