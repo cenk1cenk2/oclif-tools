@@ -44,7 +44,7 @@ importers:
         version: 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))
       '@oclif/core':
         specifier: ^5.1.18
-        version: 5.1.18
+        version: 5.1.19
       '@tsconfig/node26':
         specifier: ^26.0.2
         version: 26.0.2
@@ -422,8 +422,8 @@ packages:
       '@nestjs/platform-express':
         optional: true
 
-  '@oclif/core@5.1.18':
-    resolution: {integrity: sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==}
+  '@oclif/core@5.1.19':
+    resolution: {integrity: sha512-8Bj3Y6jGUJDTCDprlr//BwaBUCz00TzRkrP+pXYZJVn2GPdpUCB/Oz+pE3uivl44iSzZYK6u9/D0InNo5PYmuw==}
     engines: {node: '>=22.0.0'}
 
   '@oxc-project/types@0.163.0':
@@ -2358,7 +2358,7 @@ snapshots:
       '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
       tslib: 2.9.1
 
-  '@oclif/core@5.1.18':
+  '@oclif/core@5.1.19':
     dependencies:
       ansi-escapes: 4.3.2
       ansis: 3.17.0
